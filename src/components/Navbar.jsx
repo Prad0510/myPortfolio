@@ -32,8 +32,9 @@ function Navbar() {
       </ul>
 
       <a
-        href="/Pradnya_Resume.pdf"
-        download="Pradnya_Resume.pdf"
+        href="https://drive.google.com/file/d/1c27WweOkWKL3UpTbhoh03rjL7VkRXj6g/view?usp=sharing"
+        target="_blank"
+        rel="noopener noreferrer"
         className="resume-btn"
       >
         Resume ↗

@@ -1,29 +1,57 @@
+
 function About() {
-    return(
+    return (
         <section className="about" id="about">
-            <div className ="about-content">
-                <h2>A little about me</h2>
+
+            <div className="about-heading">
+                <p className="about-label">GET TO KNOW ME</p>
+
+                <h2>
+                    A little about
+                    <span> who I am.</span>
+                </h2>
+
+                <p className="about-intro">
+                    Curious by nature. An engineer by choice.
+                </p>
+
+                <div className="about-focus">
+                    <span>AI</span>
+                    <span>Backend</span>
+                    <span>Data Science</span>
+                </div>
             </div>
+
             <div className="about-details">
-                <p>
-                    I'm a final-year Computer Engineering student with
-                    a strong interest in Artificial Intelligence,
-                    Backend Development, and Data Science.
+                <p className="about-lead">
+                    I'm a final-year Computer Engineering student at
+                    Vidyalankar Institute of Technology, interested in
+                    building intelligent systems and solving practical
+                    engineering problems.
                 </p>
+
                 <p>
-                    I enjoy understanding how things work behind the
-                    scenes, designing efficient systems, and applying 
-                    them to solve real-world problems.
-                    My goal is to contribute to innovative projects that 
-                    make a positive impact on society.
+                    I enjoy exploring how things work behind the scenes —
+                    from designing reliable backend systems to applying
+                    machine learning and data-driven approaches to real
+                    world challenges.
                 </p>
+
                 <p>
-                    I'm always curious to learn new technologies,
-                    experiment with ideas, and take on challenges
-                    that help me grow as an engineer.
+                    Through my projects and experiences, I've learned
+                    to approach problems with curiosity, experiment with
+                    ideas and turn concepts into functional solutions.
+                </p>
+
+                <p>
+                    I'm always looking for opportunities to learn,
+                    collaborate and build technology that makes a
+                    meaningful difference.
                 </p>
             </div>
+
         </section>
     );
 }
+
 export default About;

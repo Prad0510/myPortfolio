@@ -16,7 +16,7 @@ function Contact() {
       </p>
 
       <a
-        href="mailto:your-email@example.com"
+        href="mailto:dhengalepradnya@gmail.com"
         className="contact-btn"
       >
         Get In Touch ↗
@@ -24,12 +24,12 @@ function Contact() {
 
       <div className="contact-socials">
         <a href="https://github.com/Prad0510"
-           target="_blank" rel="noreferrer">
+          target="_blank" rel="noreferrer">
           GitHub ↗
         </a>
 
         <a href="https://www.linkedin.com/in/pradnya-dhengale-8a795128a/"
-           target="_blank" rel="noreferrer">
+          target="_blank" rel="noreferrer">
           LinkedIn ↗
         </a>
       </div>

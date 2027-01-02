@@ -9,7 +9,8 @@ function Projects() {
         "Built an AI-powered voice support agent to automate customer queries using conversational AI and real-time audio processing.",
       technologies: ["Python", "FastAPI", "React", "Gemini API"],
       link: "https://aura-voice-agent-three.vercel.app/",
-      linkLabel: "View Live Demo ↗"
+      linkLabel: "View Live Demo ↗",
+      image: "/aura-preview.jpeg",
     },
     {
       number: "02",
@@ -22,10 +23,10 @@ function Projects() {
         "PDF Extraction",
         "Semantic Matching",
         "HDBSCAN",
-        "Telegram Bot API"
+        "Telegram Bot API",
       ],
       link: "https://t.me/MyJobPradnya2026Bot",
-      linkLabel: "Try on Telegram ↗"
+      linkLabel: "Try on Telegram ↗",
     },
     {
       number: "03",
@@ -38,10 +39,10 @@ function Projects() {
         "Spring Boot",
         "PostgreSQL",
         "Redis",
-        "Kafka"
+        "Kafka",
       ],
       link: "https://github.com/Prad0510/apexledger-core",
-      linkLabel: "View GitHub ↗"
+      linkLabel: "View GitHub ↗",
     },
     {
       number: "04",
@@ -53,16 +54,15 @@ function Projects() {
         "Node.js",
         "Express",
         "React",
-        "PostgreSQL"
+        "PostgreSQL",
       ],
       link: "https://github.com/Prad0510/CampusHire",
-      linkLabel: "View GitHub ↗"
-    }
+      linkLabel: "View GitHub ↗",
+    },
   ];
 
   return (
     <section className="projects" id="projects">
-
       <div className="projects-heading">
         <h2>Things I've Built.</h2>
         <p>
@@ -74,7 +74,6 @@ function Projects() {
       <div className="projects-list">
         {projects.map((project) => (
           <div className="project-item" key={project.title}>
-
             <span className="project-number">
               {project.number}
             </span>
@@ -90,6 +89,8 @@ function Projects() {
                 {project.description}
               </p>
 
+              
+
               <div className="project-tech">
                 {project.technologies.map((tech) => (
                   <span key={tech}>{tech}</span>
@@ -97,19 +98,35 @@ function Projects() {
               </div>
             </div>
 
-            <a
-              href={project.link}
-              target="_blank"
-              rel="noreferrer"
-              className="project-link"
-            >
-              {project.linkLabel}
-            </a>
+            
+{project.image ? (
+  <a
+    href={project.link}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="project-image-link"
+    aria-label={`View ${project.title} live demo`}
+  >
+    <img
+      src={project.image}
+      alt={`${project.title} interface`}
+    />
+    <span>View Live Demo ↗</span>
+  </a>
+) : (
+  <a
+    href={project.link}
+    target="_blank"
+    rel="noopener noreferrer"
+    className="project-link"
+  >
+    {project.linkLabel}
+  </a>
+)}
 
           </div>
         ))}
       </div>
-
     </section>
   );
 }
